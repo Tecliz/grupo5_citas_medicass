@@ -49,7 +49,7 @@ API RESTful desarrollada en **C# y .NET** para gestionar pacientes, médicos y c
 
 ## Requisitos
 
-- [.NET SDK](https://dotnet.microsoft.com/download) (versión usada: `<VERSIÓN>`)
+- [.NET SDK](https://dotnet.microsoft.com/download) (versión usada: `10.0.402`)
 - Git
 - Postman (opcional, para las pruebas)
 - Visual Studio Code o Visual Studio
@@ -60,7 +60,7 @@ API RESTful desarrollada en **C# y .NET** para gestionar pacientes, médicos y c
 
 ```bash
 # 1. Clonar el repositorio
-git clone <URL-DEL-REPOSITORIO>
+git clone <https://github.com/orlandoCalderon7/grupo5_citas_medicas>
 cd Clinica_El_Buen_Pastor
 
 # 2. Restaurar dependencias
