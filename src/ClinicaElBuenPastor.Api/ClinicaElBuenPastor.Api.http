@@ -1,0 +1,6 @@
+@ClinicaElBuenPastor.Api_HostAddress = http://localhost:5139
+
+GET {{ClinicaElBuenPastor.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
