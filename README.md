@@ -27,10 +27,9 @@ API RESTful desarrollada en **C# y .NET** para gestionar pacientes, médicos y c
 5. [Endpoints](#endpoints)
 6. [Reglas de negocio](#reglas-de-negocio)
 7. [Validaciones y manejo de errores](#validaciones-y-manejo-de-errores)
-8. [Documentación con Scalar](#documentación-con-scalar)
-9. [Pruebas con Postman](#pruebas-con-postman)
-10. [Datos de ejemplo](#datos-de-ejemplo)
-11. [Equipo](#equipo)
+8. [Pruebas con Postman](#pruebas-con-postman)
+9. [Datos de ejemplo](#datos-de-ejemplo)
+10. [Equipo](#equipo)
 
 ---
 
@@ -42,8 +41,7 @@ API RESTful desarrollada en **C# y .NET** para gestionar pacientes, médicos y c
 | `List<T>` | Almacenamiento en memoria |
 | Data Annotations | Validación de DTOs |
 | Middleware personalizado | Manejo global de excepciones |
-| OpenAPI + Scalar | Documentación interactiva |
-| Postman | Pruebas funcionales y de integración |
+|  Postman | Pruebas funcionales y de integración |
 
 ---
 
@@ -233,17 +231,6 @@ Un **middleware global** captura todas las excepciones y devuelve un JSON unifor
 - `fechaHora`: obligatoria, formato ISO 8601.
 - `motivo`: obligatorio, entre 5 y 200 caracteres.
 
----
-
-## Documentación con Scalar
-
-Con la API en ejecución, abre:
-
-```
-http://localhost:5000/scalar
-```
-
-Scalar permite explorar los endpoints y probarlos directamente desde el navegador.
 
 ---
 
