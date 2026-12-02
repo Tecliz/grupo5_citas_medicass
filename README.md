@@ -14,7 +14,7 @@ API RESTful desarrollada en **C# y .NET** para gestionar pacientes, médicos y c
   1. Elmer David Querevalu Puescas
   2. Hilda Lisbet Pomacarhua Alberco
   3. Jose Orlando Calderon Agip
-- **Enlace al repositorio:** https://github.com/orlandoCalderon7/grupo5_citas_medicas
+- **Enlace al repositorio:** https://github.com/Tecliz/grupo5_citas_medicass
 
 ---
 
@@ -58,8 +58,8 @@ API RESTful desarrollada en **C# y .NET** para gestionar pacientes, médicos y c
 
 ```bash
 # 1. Clonar el repositorio
-git clone <https://github.com/orlandoCalderon7/grupo5_citas_medicas>
-cd Clinica_El_Buen_Pastor
+git clone https://github.com/Tecliz/grupo5_citas_medicass.git
+cd grupo5_citas_medicass
 
 # 2. Restaurar dependencias
 dotnet restore
@@ -96,6 +96,7 @@ Clinica_El_Buen_Pastor/
 │       └── Program.cs       # Configuración y registro de servicios
 ├── docs/
 │   └── Clinica_El_Buen_Pastor.postman_collection.json
+├── ClinicaElBuenPastor.slnx
 └── README.md
 ```
 
@@ -195,11 +196,16 @@ Respuesta `201 Created`:
 
 ### Ciclo de vida de una cita
 
-```
-Pendiente ──► Confirmada ──► Atendida
-    │             │
-    │             └──► (reprogramar) ──► Pendiente
-    └──────────────┴──► Cancelada
+```mermaid
+stateDiagram-v2
+    [*] --> Pendiente: POST /api/citas
+    Pendiente --> Confirmada: confirmar
+    Confirmada --> Pendiente: reprogramar
+    Confirmada --> Atendida: atender
+    Pendiente --> Cancelada: cancelar (2 h antes)
+    Confirmada --> Cancelada: cancelar (2 h antes)
+    Atendida --> [*]
+    Cancelada --> [*]
 ```
 
 ---
@@ -290,8 +296,8 @@ La API inicia con datos precargados.
 
 | Id | Nombre | Especialidad |
 |---|---|---|
-| 1 | Dr. Carlos Medina | <Especialidad> |
-| 2 | Dra. Rosa Quispe | <Especialidad> |
+| 1 | Dr. Carlos Medina |  Medicina General |
+| 2 | Dra. Rosa Quispe | Pediatría |
 
 ---
 
